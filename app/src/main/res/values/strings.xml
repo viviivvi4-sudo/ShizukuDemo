@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shizuku Demo</string>
+    <string name="status_checking">Mengecek status Shizuku...</string>
+    <string name="status_not_running">❌ Shizuku belum berjalan</string>
+    <string name="status_running_no_permission">⚠️ Shizuku aktif, izin belum diberikan</string>
+    <string name="status_running_granted">✅ Shizuku aktif, izin sudah diberikan</string>
+    <string name="btn_request_permission">Minta Izin Shizuku</string>
+    <string name="btn_run_id">Jalankan: id</string>
+    <string name="btn_run_pm_list">Jalankan: pm list packages</string>
+    <string name="output_hint">Output perintah akan tampil di sini</string>
+</resources>

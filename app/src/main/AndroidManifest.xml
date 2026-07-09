@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Android 11+ menyembunyikan visibilitas paket lain secara default.
+        Query ini memungkinkan app mendeteksi apakah aplikasi Shizuku Manager
+        terpasang di perangkat (berguna untuk menampilkan pesan "install dulu").
+    -->
+    <queries>
+        <package android:name="moe.shizuku.manager" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.ShizukuDemo"
+        android:supportsRtl="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            CATATAN PENTING:
+            Kamu TIDAK perlu menambahkan <provider> ShizukuProvider secara manual
+            di sini. Dependency 'dev.rikka.shizuku:provider' sudah membawa
+            deklarasi <provider> miliknya sendiri (authorities="${applicationId}.shizuku")
+            di dalam AAR-nya, dan akan otomatis digabung (manifest merger) ke
+            manifest final saat build. Menambahkannya manual justru akan
+            menyebabkan konflik merge.
+        -->
+
+    </application>
+
+</manifest>
